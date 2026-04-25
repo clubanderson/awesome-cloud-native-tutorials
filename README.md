@@ -25,6 +25,7 @@ Tutorials hosted on github as markdown files include :octocat: (the Octocat).
 - [Inter-Service Communication](#inter-service-communication)
 - [Observability](#observability)
   - [Tracing](#tracing)
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
   <!-- Add monitoring/metrics and logging here -->
 
 
